@@ -1,7 +1,7 @@
 # MNB Valutaváltó
 
 ## Hallgató
-Polgár Béla
+Polgár Béla - TGQ8K%
 
 ## Feladat leírása
 Egyszerű grafikus valutaváltó alkalmazás, amely az MNB napi középárfolyamait használja. A beírt összeget a két lenyíló menüben kiválasztott valuta között váltja át, a nyíl gombbal pedig meg lehet cserélni a két pénznemet.
