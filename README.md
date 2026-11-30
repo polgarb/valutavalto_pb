@@ -1,12 +1,32 @@
-# MNB Valutaváltó Alkalmazás
+# MNB Valutaváltó
 
-**Hallgató:** Polgár Béla  
-**Tantárgy:** Szkript nyelvek Python  
+## Hallgató
+Polgár Béla
 
 ## Feladat leírása
-A program egy grafikus felülettel rendelkező valutaváltó alkalmazás, amely a Magyar Nemzeti Bank (MNB) hivatalos webszolgáltatásán keresztül kérdezi le az aktuális devizaárfolyamokat. A felhasználó megadhatja az átváltani kívánt összeget, két lenyíló menüből kiválaszthatja a forrás- és a célvalutát, valamint a `⇅` gombbal egy kattintással meg is cserélheti őket. A program a hivatalos középárfolyamok és devizaegységek figyelembevételével kiszámítja és megjeleníti az átváltott értéket.
+Egyszerű grafikus valutaváltó alkalmazás, amely az MNB napi középárfolyamait használja. A beírt összeget a két lenyíló menüben kiválasztott valuta között váltja át, a nyíl gombbal pedig meg lehet cserélni a két pénznemet.
 
-## Indításhoz szükséges modulok telepítése
-A program futtatásához az `mnb` külső csomag telepítése szükséges:
-```bash
+## Indításhoz szükséges modul
+```
 pip install mnb
+```
+
+## Modulok és függvények
+
+### Tanult modulok
+- `tkinter` (`ttk`, `messagebox`): az ablak, a gombok, a lenyíló menük és a hibaüzenetek kezelése (`Tk`, `Label`, `Entry`, `Button`, `Frame`, `Combobox`, `bind`, `command`)
+- `datetime`: a lekérdezés időpontjának kiírása (`now()`, `strftime()`)
+
+### Bemutatandó modul
+- `mnb`: az MNB árfolyamok lekérdezése
+- `get_currencies()`
+- `get_current_exchange_rates()`
+- `get_currency_units()`
+
+### Saját modul
+- `valuta_pb.py`
+- `atvaltas_szamitas_pb()`: kiszámolja az átváltott összeget az árfolyamok és az egységek alapján
+
+## Osztályok
+- `ValutaValtoPB` (`valuta_pb.py`): lekéri és eltárolja az MNB adatokat, és elvégzi az átváltást (`adatok_betoltese`, `valtas`)
+- `ValutaApp` (`main.py`): felépíti a grafikus felületet és kezeli a gombnyomásokat (`adatok_inicializalasa`, `valutak_csereje`, `atvaltas_esemeny`)
